@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Temario - Curso de Chino Mandarín</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">🌍 Academia de Idiomas</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="../cursos.html">Cursos</a></li>
+          <li class="nav-item"><a class="nav-link" href="../inscripcion.html">Inscripción</a></li>
+          <li class="nav-item"><a class="nav-link" href="../inscritos.html">Inscritos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TEMARIO INTERACTIVO -->
+  <main class="container my-5">
+    <div class="temario-section">
+      <h2>Temario - Curso de Chino Mandarín</h2>
+      <p>Haz clic en cada tema para explorar el contenido completo del curso.</p>
+
+      <ul class="temario-list">
+        <li class="temario-item">
+          <div class="temario-header">
+            Introducción al chino mandarín y sistema de escritura
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Conoce el origen del idioma, su relevancia global y aprende sobre el sistema de caracteres chinos (hanzi) y el alfabeto fonético pinyin.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Tonos, pronunciación y reglas básicas del pinyin
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Aprende los cuatro tonos del mandarín, su pronunciación correcta y cómo se representan con el sistema pinyin, fundamental para la comprensión oral.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Saludos, presentaciones y frases cotidianas
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Frases básicas para saludar, presentarte, despedirte y desenvolverte en conversaciones simples del día a día.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Gramática básica: estructura de oraciones y partículas
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Estudiaremos la estructura SVO (sujeto-verbo-objeto), el uso de partículas fundamentales como "的 (de)" y cómo formar oraciones simples correctamente.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Vocabulario esencial y expresiones comunes
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Aprenderás vocabulario básico relacionado con números, familia, tiempo, comida, transporte y situaciones cotidianas importantes.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Comprensión auditiva y práctica de tonos
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Ejercicios de escucha y repetición enfocados en la pronunciación de tonos, comprensión auditiva y fluidez en frases cortas.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Lectura de caracteres básicos y reconocimiento visual
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Aprenderás los caracteres más usados, técnicas para memorizarlos y cómo reconocer palabras y frases en textos sencillos.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Escritura básica y formación de caracteres
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Ejercicios para aprender el orden correcto de trazos, escribir caracteres simples y formar palabras y frases cortas.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Conversación práctica y evaluación final
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Simulaciones de conversaciones reales, ejercicios de pronunciación avanzada y evaluación final para medir tu progreso.
+          </div>
+        </li>
+      </ul>
+
+      <a href="../cursos.html" class="btn-back mt-4">← Regresar a Cursos</a>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-4">
+    <p class="mb-0">© 2025 Academia de Idiomas | Todos los derechos reservados</p>
+    <p class="small mb-0">Desarrollado para fines académicos</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Interactividad del temario
+    document.querySelectorAll('.temario-item').forEach(item => {
+      item.addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>
+

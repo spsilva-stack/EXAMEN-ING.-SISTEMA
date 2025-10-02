@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Temario - Curso de Japonés</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">🌍 Academia de Idiomas</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="../cursos.html">Cursos</a></li>
+          <li class="nav-item"><a class="nav-link" href="../inscripcion.html">Inscripción</a></li>
+          <li class="nav-item"><a class="nav-link" href="../inscritos.html">Inscritos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TEMARIO INTERACTIVO -->
+  <main class="container my-5">
+    <div class="temario-section">
+      <h2>Temario - Curso de Japonés</h2>
+      <p>Haz clic en cada tema para ver los contenidos detallados del curso.</p>
+
+      <ul class="temario-list">
+        <li class="temario-item">
+          <div class="temario-header">
+            Introducción al idioma japonés y su sistema de escritura
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Conoce el origen del idioma japonés, sus características lingüísticas y aprende sobre los tres sistemas de escritura: hiragana, katakana y kanji.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Pronunciación, sílabas y reglas de escritura básica
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Aprende la pronunciación correcta de las sílabas japonesas, la estructura fonética del idioma y las reglas fundamentales para leer y escribir hiragana y katakana.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Saludos, presentaciones y expresiones cotidianas
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Domina frases básicas para saludar, presentarte, despedirte y desenvolverte en situaciones cotidianas con diferentes niveles de formalidad.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Gramática básica: estructura de oraciones y partículas
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Estudia la estructura típica de las oraciones japonesas (Sujeto - Objeto - Verbo), el uso de partículas esenciales como は (wa), を (wo) y に (ni), y cómo formar frases simples.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Vocabulario esencial y frases útiles
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Aprende vocabulario básico relacionado con números, familia, transporte, comidas, días de la semana y expresiones comunes en contextos diarios.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Comprensión auditiva y entonación
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Mejora tu comprensión oral con ejercicios de escucha, práctica de entonación natural y diálogos cortos en diferentes contextos.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Lectura y escritura de hiragana, katakana y kanji básicos
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Practicarás la lectura y escritura de los dos silabarios principales y conocerás los primeros kanji más utilizados en el idioma japonés.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Conversación práctica y evaluación final
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Participarás en simulaciones de conversaciones reales y realizarás una evaluación final que consolidará todo lo aprendido en el curso.
+          </div>
+        </li>
+      </ul>
+
+      <a href="../cursos.html" class="btn-back mt-4">← Regresar a Cursos</a>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-4">
+    <p class="mb-0">© 2025 Academia de Idiomas | Todos los derechos reservados</p>
+    <p class="small mb-0">Desarrollado para fines académicos</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Interactividad del temario
+    document.querySelectorAll('.temario-item').forEach(item => {
+      item.addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>
+

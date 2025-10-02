@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Temario - Curso de Italiano</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">🌍 Academia de Idiomas</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="../cursos.html">Cursos</a></li>
+          <li class="nav-item"><a class="nav-link" href="../inscripcion.html">Inscripción</a></li>
+          <li class="nav-item"><a class="nav-link" href="../inscritos.html">Inscritos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TEMARIO INTERACTIVO -->
+  <main class="container my-5">
+    <div class="temario-section">
+      <h2>Temario - Curso de Italiano</h2>
+      <p>Haz clic en cada tema para ver el contenido completo del curso.</p>
+
+      <ul class="temario-list">
+        <li class="temario-item">
+          <div class="temario-header">
+            Introducción al idioma italiano y pronunciación
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Descubre el origen y la importancia del idioma italiano. Aprende el alfabeto, sonidos característicos y reglas básicas de pronunciación.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Saludos, presentaciones y frases básicas
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Aprenderás a saludar, presentarte, despedirte y utilizar expresiones comunes en diferentes contextos de conversación cotidiana.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Gramática esencial: sustantivos, artículos y verbos
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Estudiaremos los fundamentos gramaticales: género y número de sustantivos, uso de artículos y conjugación de verbos regulares en presente.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Vocabulario básico y expresiones cotidianas
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Vocabulario relacionado con familia, tiempo, compras, transporte, comidas y actividades diarias, además de frases útiles en situaciones comunes.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Comprensión auditiva y pronunciación avanzada
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Ejercicios de escucha con audios auténticos y prácticas de pronunciación para mejorar tu acento y entonación en italiano.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Lectura y análisis de textos sencillos
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Lectura guiada de textos breves, análisis de estructuras gramaticales, comprensión de vocabulario en contexto y actividades de interpretación.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Escritura básica y redacción de frases
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Aprenderás a redactar frases simples, describir personas, objetos o lugares, y escribir pequeños párrafos con vocabulario aprendido.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Conversación práctica y evaluación final
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Realizarás actividades de conversación en contextos reales y completarás una evaluación final para medir tu progreso en el idioma.
+          </div>
+        </li>
+      </ul>
+
+      <a href="../cursos.html" class="btn-back mt-4">← Regresar a Cursos</a>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-4">
+    <p class="mb-0">© 2025 Academia de Idiomas | Todos los derechos reservados</p>
+    <p class="small mb-0">Desarrollado para fines académicos</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Interactividad del temario
+    document.querySelectorAll('.temario-item').forEach(item => {
+      item.addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>
+

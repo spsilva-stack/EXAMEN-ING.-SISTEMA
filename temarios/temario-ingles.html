@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Temario - Curso de Inglés</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">🌍 Academia de Idiomas</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="../cursos.html">Cursos</a></li>
+          <li class="nav-item"><a class="nav-link" href="../inscripcion.html">Inscripción</a></li>
+          <li class="nav-item"><a class="nav-link" href="../inscritos.html">Inscritos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TEMARIO INTERACTIVO -->
+  <main class="container my-5">
+    <div class="temario-section">
+      <h2>Temario - Curso de Inglés</h2>
+      <p>Haz clic en cada tema para ver el contenido detallado del curso.</p>
+
+      <ul class="temario-list">
+        <li class="temario-item">
+          <div class="temario-header">
+            Introducción al idioma inglés y pronunciación básica
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Se explican los orígenes del idioma, el alfabeto inglés y las reglas básicas de pronunciación de vocales y consonantes.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Gramática fundamental: tiempos verbales y estructuras
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Aprenderás los tiempos verbales principales: presente simple, presente continuo y pasado simple, además de la estructura básica de las oraciones.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Vocabulario de uso cotidiano
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Conoce palabras y frases para situaciones comunes como compras, transporte, saludos, actividades diarias y conversaciones básicas.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Comprensión auditiva y diálogos básicos
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Mejora tu capacidad de comprensión escuchando audios, practicando pronunciación y participando en diálogos simples.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Lectura y escritura básica
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Aprenderás a leer textos sencillos y redactar frases y párrafos básicos utilizando el vocabulario y gramática aprendidos.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Conversación práctica
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Desarrollarás tus habilidades de conversación con actividades enfocadas en situaciones reales como pedir comida, presentarte o viajar.
+          </div>
+        </li>
+
+        <li class="temario-item">
+          <div class="temario-header">
+            Evaluaciones y repaso final
+            <span class="arrow">▶</span>
+          </div>
+          <div class="temario-body">
+            Realizarás ejercicios de repaso y evaluaciones finales para reforzar y consolidar todos los conocimientos adquiridos en el curso.
+          </div>
+        </li>
+      </ul>
+
+      <a href="../cursos.html" class="btn-back mt-4">← Regresar a Cursos</a>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-4">
+    <p class="mb-0">© 2025 Academia de Idiomas | Todos los derechos reservados</p>
+    <p class="small mb-0">Desarrollado para fines académicos</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Interactividad para abrir/cerrar temas
+    document.querySelectorAll('.temario-item').forEach(item => {
+      item.addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>

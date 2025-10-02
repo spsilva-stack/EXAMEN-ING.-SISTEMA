@@ -1,0 +1,426 @@
+/* =================================================
+   style.css - Academia de Idiomas (completo)
+   Incluye: generales, navbar, hero, cards, cursos,
+   formularios, tabla inscritos, temarios interactivos
+   ================================================= */
+
+/* ===============================
+   ESTILOS GENERALES
+================================= */
+:root{
+  --accent-1: #00b894; /* verde brillante */
+  --accent-2: #019875; /* verde oscuro */
+  --accent-3: #00695c; /* verde más oscuro */
+  --soft-yellow: #ffeaa7;
+  --bg: #fdfdfd;
+  --muted: #555;
+  --card-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  --card-shadow-hover: 0 10px 25px rgba(0,0,0,0.15);
+  --radius: 12px;
+  --max-width: 1200px;
+}
+
+* { box-sizing: border-box; }
+html,body { height: 100%; }
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: var(--bg);
+  color: #222;
+  padding-top: 70px; /* espacio por navbar fijo */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+}
+
+/* Headings */
+h1,h2,h3,h4,h5 { font-weight: 700; margin: 0 0 .5rem 0; color: #111; }
+
+/* Links */
+a { color: var(--accent-2); text-decoration: none; transition: color .2s ease; }
+a:hover { color: var(--accent-1); }
+
+/* Container helper */
+.container { max-width: var(--max-width); margin: 0 auto; padding: 0 18px; }
+
+/* Small helpers */
+.text-center { text-align: center; }
+.muted { color: var(--muted); }
+
+/* ===============================
+   NAVBAR
+================================= */
+.navbar {
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+.navbar .container { display:flex; align-items:center; justify-content:space-between; padding: 0; }
+.navbar-brand { font-weight: 800; color: #fff !important; }
+.navbar .nav-link {
+  color: #eafaf1 !important;
+  margin-left: 14px;
+  font-weight: 600;
+}
+.navbar .nav-link:hover { color: var(--soft-yellow) !important; }
+
+/* navbar collapse (bootstrap will handle) */
+
+/* ===============================
+   HERO SECTION
+================================= */
+.hero {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(1,152,117,0.55); /* overlay verde */
+  z-index: 0;
+}
+
+.hero .hero-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: .6rem;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+.hero p.lead {
+  font-size: 1.05rem;
+  margin-bottom: 1.25rem;
+  color: #f8f9f9;
+}
+
+.btn-hero, .btn-cta {
+  display:inline-block;
+  border-radius: 30px;
+  padding: 12px 26px;
+  font-weight:700;
+  border: none;
+  cursor: pointer;
+  transition: all .25s ease;
+  text-decoration: none;
+}
+.btn-hero { background: var(--soft-yellow); color: #222; }
+.btn-hero:hover { background: var(--accent-1); color: #fff; }
+
+/* ===============================
+   CARDS (index, presentación)
+================================= */
+.card {
+  border: none;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #fff;
+  box-shadow: var(--card-shadow);
+  transition: transform .28s ease, box-shadow .28s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.card-body { padding: 18px; }
+
+/* card title color */
+.card-title { color: var(--accent-2); font-weight: 700; }
+
+/* card image handling */
+.card img { width: 100%; height: auto; display:block; object-fit: cover; }
+
+/* ===============================
+   SECCIÓN CURSOS
+================================= */
+.cursos-section { padding: 60px 18px; background: var(--bg); }
+.cursos-section h2 {
+  text-align:center;
+  font-size: 2.2rem;
+  margin-bottom: 28px;
+  color: var(--accent-2);
+}
+
+/* .curso-card (reusable) */
+.curso-card {
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: var(--card-shadow);
+  transition: transform .25s ease, box-shadow .25s ease;
+  display:flex;
+  flex-direction:column;
+  height:100%;
+}
+.curso-card img { height: 180px; object-fit:cover; transition: transform .25s ease; }
+.curso-card:hover img { transform: scale(1.05); }
+.curso-card .card-body { display:flex; flex-direction:column; justify-content:space-between; padding: 18px; text-align:center; }
+.curso-card .btn { align-self:center; margin-top: 8px; }
+
+/* curso button */
+.curso-card .btn {
+  background: var(--accent-1);
+  color: #fff;
+  border-radius: 30px;
+  border: none;
+  padding: 8px 18px;
+  font-weight:700;
+  transition: background .2s ease;
+}
+.curso-card .btn:hover { background: var(--accent-3); }
+
+/* ===============================
+   FORMULARIOS (inscripción)
+================================= */
+.form-section {
+  background: #f6fbf8;
+  padding: 40px 18px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  margin: 30px auto;
+  max-width: 760px;
+}
+
+.form-section h2 { text-align:center; font-size:1.9rem; margin-bottom: 16px; color: var(--accent-2); }
+
+.form-label { font-weight: 600; color: var(--accent-3); }
+.form-control, .form-select {
+  border-radius: 10px;
+  border: 1px solid #d0d7d6;
+  padding: 10px 12px;
+  transition: box-shadow .18s ease, border-color .18s ease;
+  background: #fff;
+}
+
+.form-control:focus, .form-select:focus {
+  outline: none;
+  border-color: var(--accent-1);
+  box-shadow: 0 0 8px rgba(0,184,148,0.15);
+}
+
+.form-check-input:checked { background-color: var(--accent-1); border-color: var(--accent-1); }
+
+.btn-primary {
+  background: var(--accent-1);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 24px;
+  font-weight: 700;
+}
+.btn-primary:hover { background: var(--accent-3); }
+
+/* validation visuals */
+.was-validated .form-control:invalid, .was-validated .form-select:invalid {
+  border-color: #e74c3c;
+}
+
+/* ===============================
+   TABLA INSCRITOS
+================================= */
+.inscritos-section {
+  background: #f9fcfb;
+  padding: 30px 18px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  margin: 20px auto;
+  max-width: 1100px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.table thead {
+  background: var(--accent-1);
+  color: #fff;
+  font-weight: 700;
+}
+.table th, .table td {
+  padding: 12px 14px;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 0.95rem;
+}
+.table tbody tr:nth-child(odd) { background: #f8fdfc; }
+.table tbody tr:hover { background: #eafaf1; }
+
+/* small action button */
+.btn-danger.btn-sm {
+  background:#e74c3c;
+  border:none;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+}
+.btn-danger.btn-sm:hover { background: #c0392b; color: #fff; }
+
+/* counters area */
+#counters { margin-top: 12px; font-size: 0.95rem; color: var(--accent-3); text-align: right; }
+
+/* responsive table -> stack cards on small screens */
+@media (max-width: 768px) {
+  .table thead { display: none; }
+  .table, .table tbody, .table tr, .table td { display: block; width: 100%; }
+  .table tr { margin-bottom: 14px; box-shadow: 0 3px 8px rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden; }
+  .table td { text-align: left; padding: 10px 12px; position: relative; }
+  .table td::before {
+    content: attr(data-label);
+    display: block;
+    font-weight: 700;
+    color: var(--accent-2);
+    margin-bottom: 6px;
+  }
+}
+
+/* ===============================
+   TEMARIOS (LISTA ESTILIZADA + INTERACTIVO)
+================================= */
+.temario-section {
+  background: var(--bg);
+  padding: 40px 18px;
+  max-width: 900px;
+  margin: 0 auto 40px;
+}
+
+.temario-section h2 { text-align:center; font-size: 2rem; margin-bottom: 10px; color: var(--accent-2); }
+.temario-section p { text-align:center; color: var(--muted); margin-bottom: 18px; }
+
+/* Temario list */
+.temario-list { list-style:none; padding:0; margin:0; }
+.temario-item {
+  background: #fff;
+  margin-bottom: 14px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  overflow: hidden;
+  transition: transform .25s ease, background .18s ease;
+  cursor: pointer;
+}
+.temario-item:hover { transform: translateX(5px); background: #eafaf1; }
+
+/* header line */
+.temario-header {
+  padding: 14px 18px;
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 12px;
+  font-weight: 700;
+  color: #222;
+}
+.temario-header::before {
+  content: "📘";
+  display:inline-block;
+  margin-right: 10px;
+  font-size: 1.2rem;
+  color: var(--accent-1);
+}
+
+/* arrow indicator */
+.temario-header .arrow {
+  margin-left: 12px;
+  transition: transform .25s ease;
+  color: var(--accent-2);
+  font-size: 1.05rem;
+}
+
+/* body (hidden by default) */
+.temario-body {
+  display: none;
+  padding: 14px 18px;
+  border-top: 1px solid #eee;
+  background: #fcfffe;
+  color: #333;
+  font-size: 0.98rem;
+  animation: fadeIn .26s ease both;
+}
+
+/* active state */
+.temario-item.active .temario-body { display:block; }
+.temario-item.active .temario-header .arrow { transform: rotate(90deg); }
+
+/* fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* regresa */
+.btn-back {
+  display:inline-block;
+  margin-top: 18px;
+  background: var(--accent-1);
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.btn-back:hover { background: var(--accent-3); }
+
+/* ===============================
+   UTILIDADES (small)
+================================= */
+.small { font-size: .85rem; color: var(--muted); }
+.gap-2 { gap: .5rem; }
+.mb-1 { margin-bottom: .25rem; }
+.mt-1 { margin-top: .25rem; }
+
+/* ===============================
+   FOOTER
+================================= */
+footer {
+  background: linear-gradient(90deg, var(--accent-2), var(--accent-3));
+  color: #fff;
+  padding: 20px 18px;
+  text-align: center;
+  font-size: .95rem;
+  margin-top: 30px;
+}
+
+/* ===============================
+   RESPONSIVIDAD
+================================= */
+@media (max-width: 992px) {
+  .curso-card img { height: 160px; }
+  .hero { min-height: 60vh; }
+  .container { padding: 0 16px; }
+}
+
+@media (max-width: 768px) {
+  .curso-card img { height: 140px; }
+  .temario-header { font-size: .98rem; }
+  .form-section { padding: 24px; }
+}
+
+@media (max-width: 576px) {
+  .curso-card img { height: 120px; }
+  .hero { min-height: 55vh; background-position: center; }
+  .temario-section { padding: 20px; }
+  .temario-header::before { margin-right: 8px; }
+  .btn-back { width: 100%; text-align:center; }
+}
+
+/* End of style.css */
